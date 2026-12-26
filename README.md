@@ -5,10 +5,14 @@ Shared Android libraries for the Purr apps. Each folder is one library, and an a
 | Library | What it does |
 | --- | --- |
 | [covers](covers/README.md) | Homepage cover photos and videos, and the "Your covers" screen |
+| [drive](drive/README.md) | Backup, restore and sync through the person's own Google Drive, on Android and the Mac |
 
 ## Include a library in an app
 
-The app needs Android Gradle plugin 9 or newer, `compileSdk` 37 and Compose. The steps use `covers`.
+`drive` comes ready built instead, because Purrdo still uses Android Gradle plugin 8: follow
+[its own steps](drive/README.md#add-it-to-an-app). The steps below are for `covers`.
+
+The app needs Android Gradle plugin 9 or newer, `compileSdk` 37 and Compose.
 
 1. Add this repository as a submodule. It stays at the version you added until you update it.
 
@@ -40,6 +44,7 @@ To update later: `git submodule update --remote libs/purr-components`, then comm
 ## Change a library
 
 Change it here first, then update the submodule in each app. `./gradlew testDebugUnitTest` runs the tests.
+`drive` builds by itself, with [its own steps](drive/README.md#change-it).
 
 To add a library, make a folder with its own `build.gradle.kts` and `README.md`, include it in `settings.gradle.kts`,
 and add it to the table above. Write its dependency versions in its own build file, so any app can include the folder.

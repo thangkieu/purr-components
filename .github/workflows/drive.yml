@@ -1,0 +1,48 @@
+name: Drive
+
+on:
+  push:
+    branches: [main]
+    paths: ['drive/**', '.github/workflows/drive.yml', '.github/scripts/publish-drive.sh']
+  pull_request:
+    paths: ['drive/**', '.github/workflows/drive.yml', '.github/scripts/publish-drive.sh']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Test and build
+        working-directory: drive
+        run: ./gradlew --stacktrace desktopTest publishAllPublicationsToFolderRepository
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: test-reports
+          path: drive/build/reports/tests
+
+  publish:
+    # Puts a new version on the "maven" branch, where the apps get it. A version that is there is never replaced.
+    needs: test
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    concurrency: publish
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - run: .github/scripts/publish-drive.sh
