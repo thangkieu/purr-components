@@ -31,7 +31,8 @@ dependencies {
   api(platform("androidx.compose:compose-bom:2026.06.01"))
   api("androidx.compose.material3:material3")
   api("androidx.compose.ui:ui")
-  api("androidx.datastore:datastore-preferences:1.1.7")
+  // Older versions can miss a change saved while a screen opens, and then show the wrong cover.
+  api("androidx.datastore:datastore-preferences:1.3.0")
   implementation("androidx.activity:activity-compose:1.10.1")
   implementation("androidx.compose.material:material-icons-extended")
   implementation("androidx.core:core-ktx:1.18.0")
