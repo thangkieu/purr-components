@@ -3,34 +3,7 @@
 The homepage cover photos and videos shared by the Purr Android apps: the moving header picture, the full screen
 "Your covers", importing photos and videos, the saved settings, and the automatic change.
 
-## Include it in an app
-
-The app needs Android Gradle plugin 9 or newer, `compileSdk` 37 and Compose.
-
-1. Add this repository to the app's as a submodule. It stays at the version you added until you update it.
-
-   ```sh
-   git submodule add https://github.com/thangkieu/purr-journal.git libs/purr-journal
-   ```
-
-2. In `settings.gradle.kts`:
-
-   ```kotlin
-   include(":covers")
-   project(":covers").projectDir = file("libs/purr-journal/covers")
-   ```
-
-3. In the top `build.gradle.kts`, next to the Android application plugin and with the same version:
-
-   ```kotlin
-   id("com.android.library") version "<your Android Gradle plugin version>" apply false
-   ```
-
-4. In the app's `build.gradle.kts`: `implementation(project(":covers"))`
-
-5. In GitHub Actions, give `actions/checkout` the option `submodules: true`.
-
-To update later: `git submodule update --remote libs/purr-journal`, then commit.
+To include it in an app, follow the steps in the [main README](../README.md#include-a-library-in-an-app).
 
 ## Use it
 

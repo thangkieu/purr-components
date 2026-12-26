@@ -1,7 +1,7 @@
 // The shared covers library for the Purr Android apps. See README.md for how an app includes it.
 //
-// Versions are written out here rather than taken from this repository's version catalog, so other
-// apps can include this folder as a module of theirs. An app that uses newer versions gets those.
+// Versions are written out here rather than in a shared version catalog, so any app can include this
+// folder as a module of its own. An app that uses newer versions gets those.
 plugins {
   id("com.android.library")
   id("org.jetbrains.kotlin.plugin.compose")
