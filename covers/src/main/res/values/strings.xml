@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An app can replace any of these by having a string with the same name. -->
+<resources>
+    <!-- Your app's name, as it reads in the middle of a sentence. -->
+    <string name="covers_app_name">the app</string>
+
+    <string name="covers_title">Your covers</string>
+    <string name="covers_back">Back</string>
+    <string name="covers_cancel">Cancel</string>
+    <string name="covers_undo">Undo</string>
+    <string name="covers_add">Add cover photos or videos</string>
+    <string name="covers_add_tile">Add photo\nor video</string>
+    <string name="covers_remove">Remove</string>
+    <string name="covers_removed">Cover removed</string>
+    <string name="covers_next">Show next cover</string>
+    <string name="covers_move_earlier">Move earlier</string>
+    <string name="covers_move_later">Move later</string>
+    <string name="covers_hint_reorder">Hold a cover and drag it to change the order.</string>
+    <string name="covers_hint_videos">Videos play without sound, up to %1$d seconds, and only while %2$s is open.</string>
+
+    <string name="covers_cd_photo">Cover photo</string>
+    <string name="covers_cd_video">Cover video</string>
+    <string name="covers_cd_photo_tile">Cover photo %1$d</string>
+    <string name="covers_cd_video_tile">Cover video %1$d</string>
+    <string name="covers_cd_preview">Preview of your cover</string>
+    <string name="covers_preview_empty">Your cover will show here</string>
+
+    <string name="covers_look_title">Look</string>
+    <string name="covers_dim">Dim</string>
+    <string name="covers_blur">Blur</string>
+    <string name="covers_blur_off">Off</string>
+    <string name="covers_blur_light">Light</string>
+    <string name="covers_blur_medium">Medium</string>
+    <string name="covers_blur_strong">Strong</string>
+    <string name="covers_match_title">Match colours to the cover</string>
+    <string name="covers_match_body">Buttons and highlights take their colour from the cover.</string>
+
+    <string name="covers_tap_title">Tapping the cover</string>
+    <string name="covers_tap_next">Next cover</string>
+    <string name="covers_tap_nothing">Nothing</string>
+    <string name="covers_hint_tap_one">With only one cover, a tap opens Your covers so you can add more.</string>
+
+    <string name="covers_change_title">Change automatically</string>
+    <string name="covers_change_off">Off</string>
+    <string name="covers_change_open">On open</string>
+    <string name="covers_change_hour">Hourly</string>
+    <string name="covers_change_day">Daily</string>
+
+    <string name="covers_adjust">Move or zoom</string>
+    <string name="covers_adjust_title">Adjust cover</string>
+    <string name="covers_adjust_hint">Drag to move your cover, pinch to zoom.</string>
+    <string name="covers_adjust_reset">Reset</string>
+    <string name="covers_adjust_save">Save</string>
+
+    <string name="covers_video_preparing_title">Getting your video ready</string>
+    <string name="covers_video_preparing_body">Making a small copy of up to %1$d seconds without sound, so it plays without using much battery.</string>
+    <string name="covers_full">You can keep up to %1$d covers. Remove one first.</string>
+    <string name="covers_some_left_out">You can keep up to %1$d covers, so some were left out</string>
+    <string name="covers_none_opened">Couldn\'t open that. Try another photo or video.</string>
+    <string name="covers_some_not_opened">Some of those couldn\'t be opened</string>
+    <string name="covers_video_trimmed">Kept the first %1$d seconds of the video</string>
+    <plurals name="covers_added">
+        <item quantity="one">Cover added</item>
+        <item quantity="other">%1$d covers added</item>
+    </plurals>
+</resources>
