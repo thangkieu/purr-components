@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "uk.purrspective",
+    "module": "drive-testing",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.json",
+          "module": "json",
+          "version": {
+            "requires": "20240303"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drive-testing-0.1.0.jar",
+          "url": "drive-testing-0.1.0.jar",
+          "size": 18728,
+          "sha512": "1c0fd1576633423799320b533495df10d5b5038b97956c5d0aaf40af76b1c0f08caefac1c6babc0951f9a81259cb602d7250d808ae92da6e4a0171592d7b4023",
+          "sha256": "9c202e834c6bed3e309f55f6c76a17c1cef6f9b0f04cd17da30d31d65724a424",
+          "sha1": "c464bdfe19c46401f5b21970f9b70abfc461f35b",
+          "md5": "0b4d28ee2036b31083258cf295b6b1db"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.json",
+          "module": "json",
+          "version": {
+            "requires": "20240303"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drive-testing-0.1.0.jar",
+          "url": "drive-testing-0.1.0.jar",
+          "size": 18728,
+          "sha512": "1c0fd1576633423799320b533495df10d5b5038b97956c5d0aaf40af76b1c0f08caefac1c6babc0951f9a81259cb602d7250d808ae92da6e4a0171592d7b4023",
+          "sha256": "9c202e834c6bed3e309f55f6c76a17c1cef6f9b0f04cd17da30d31d65724a424",
+          "sha1": "c464bdfe19c46401f5b21970f9b70abfc461f35b",
+          "md5": "0b4d28ee2036b31083258cf295b6b1db"
+        }
+      ]
+    }
+  ]
+}

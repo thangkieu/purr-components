@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../drive/0.1.0/drive-0.1.0.module",
+    "group": "uk.purrspective",
+    "module": "drive",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "desktopApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.json",
+          "module": "json",
+          "version": {
+            "requires": "20240303"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drive-desktop-0.1.0.jar",
+          "url": "drive-desktop-0.1.0.jar",
+          "size": 171335,
+          "sha512": "5f6218fc850904a14ad91f50857e6854cd2f3b35e5c9de62d028614db0b6883e3ae6975534c205483d7b979133cd90dd893ff5dbc0554aa0d0e1c84ad1b115bd",
+          "sha256": "7edc29677f312585c5307908ecd4590e938d2a4d160cebddfc234bc11c54b33a",
+          "sha1": "30200e8bda2f5da21e5354bc1f5ce1ba7fa6a503",
+          "md5": "f5bea9391a6a23a0e8015b3750b1d2db"
+        }
+      ]
+    },
+    {
+      "name": "desktopRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.json",
+          "module": "json",
+          "version": {
+            "requires": "20240303"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drive-desktop-0.1.0.jar",
+          "url": "drive-desktop-0.1.0.jar",
+          "size": 171335,
+          "sha512": "5f6218fc850904a14ad91f50857e6854cd2f3b35e5c9de62d028614db0b6883e3ae6975534c205483d7b979133cd90dd893ff5dbc0554aa0d0e1c84ad1b115bd",
+          "sha256": "7edc29677f312585c5307908ecd4590e938d2a4d160cebddfc234bc11c54b33a",
+          "sha1": "30200e8bda2f5da21e5354bc1f5ce1ba7fa6a503",
+          "md5": "f5bea9391a6a23a0e8015b3750b1d2db"
+        }
+      ]
+    },
+    {
+      "name": "desktopSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "drive-desktop-0.1.0-sources.jar",
+          "url": "drive-desktop-0.1.0-sources.jar",
+          "size": 24618,
+          "sha512": "641c182546783f8d88425f26352e24159bbae55d1cbf4cbd62aa5428d2a9d243fcb6d23298b418b2839258db8b9cb4efdc987557a103a92b63acd0575d17f156",
+          "sha256": "2df658772a1fd30f4dea13670d580be3364d6bf08af1e75666a1094382a47059",
+          "sha1": "9135b6257ea9b84d997443989715b467bbb9a5fa",
+          "md5": "fc6afea70f13f1bd8aab3d5cd9325af3"
+        }
+      ]
+    }
+  ]
+}

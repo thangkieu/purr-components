@@ -1,0 +1,191 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../drive/0.1.0/drive-0.1.0.module",
+    "group": "uk.purrspective",
+    "module": "drive",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.work",
+          "module": "work-runtime-ktx",
+          "version": {
+            "requires": "2.10.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "drive-release.aar",
+          "url": "drive-android-0.1.0.aar",
+          "size": 159832,
+          "sha512": "76ffdee49b0c255e7900de49a5b63c4a9a4bbbc3a1c529f8f1da99de923ab5ae7a81e454ec7ba734b950c0c5a7604f8c3cea64bf51c38f2bdb4e82894b147706",
+          "sha256": "baebd1d97a33f79d2ebc67b8e8827cef5cc1329e60a588bee1351e5fcaf5786c",
+          "sha1": "aa1d40ec87f1452c3446fb96fe8aec34ecb2da84",
+          "md5": "9f4473b9a626c101222ca7df55743641"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.work",
+          "module": "work-runtime-ktx",
+          "version": {
+            "requires": "2.10.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-auth",
+          "version": {
+            "requires": "22.0.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.1"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "drive-release.aar",
+          "url": "drive-android-0.1.0.aar",
+          "size": 159832,
+          "sha512": "76ffdee49b0c255e7900de49a5b63c4a9a4bbbc3a1c529f8f1da99de923ab5ae7a81e454ec7ba734b950c0c5a7604f8c3cea64bf51c38f2bdb4e82894b147706",
+          "sha256": "baebd1d97a33f79d2ebc67b8e8827cef5cc1329e60a588bee1351e5fcaf5786c",
+          "sha1": "aa1d40ec87f1452c3446fb96fe8aec34ecb2da84",
+          "md5": "9f4473b9a626c101222ca7df55743641"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "drive-android-0.1.0-sources.jar",
+          "url": "drive-android-0.1.0-sources.jar",
+          "size": 24908,
+          "sha512": "b2fd7c98fac18d2b0ed79d8617b6301e7de592fa9d5588282675d93abab085df5a6275df2c3e05460a1a091a904e131718c2f76c68207b7a1d61e035f1f98cb3",
+          "sha256": "eb510e8087980111dc38ae73ca5b9fa0508eb3b1753e22f44f297072e2fc07ed",
+          "sha1": "b2a90cd6083a5a6f0d2c887c401c647046c25117",
+          "md5": "d4649ce47ac778bbe3c0f776ddf4a4ab"
+        }
+      ]
+    }
+  ]
+}
