@@ -3,9 +3,9 @@ name: Drive
 on:
   push:
     branches: [main]
-    paths: ['drive/**', '.github/workflows/drive.yml', '.github/scripts/publish-drive.sh']
+    paths: ['drive/**', '.github/workflows/drive.yml', '.github/scripts/publish.sh']
   pull_request:
-    paths: ['drive/**', '.github/workflows/drive.yml', '.github/scripts/publish-drive.sh']
+    paths: ['drive/**', '.github/workflows/drive.yml', '.github/scripts/publish.sh']
   workflow_dispatch:
 
 permissions:
@@ -45,4 +45,4 @@ jobs:
           distribution: temurin
           java-version: 17
       - uses: gradle/actions/setup-gradle@v4
-      - run: .github/scripts/publish-drive.sh
+      - run: .github/scripts/publish.sh drive

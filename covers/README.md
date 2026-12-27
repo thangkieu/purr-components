@@ -3,7 +3,25 @@
 The homepage cover photos and videos shared by the Purr Android apps: the moving header picture, the full screen
 "Your covers", importing photos and videos, the saved settings, and the automatic change.
 
-To include it in an app, follow the steps in the [main README](../README.md#include-a-library-in-an-app).
+## Add it to an app
+
+In `settings.gradle.kts`, inside `dependencyResolutionManagement { repositories { … } }`:
+
+```kotlin
+maven {
+    url = uri("https://raw.githubusercontent.com/thangkieu/purr-components/maven")
+    content { includeGroup("uk.purrspective") }
+}
+```
+
+In `app/build.gradle.kts`:
+
+```kotlin
+implementation("uk.purrspective:covers:0.1.0")
+```
+
+It needs Compose, Kotlin 2.3, Android Gradle plugin 8.9.1, `compileSdk` 36 and Android 7 (`minSdk 24`), or newer. No
+GitHub account or key is needed.
 
 ## Use it
 
@@ -39,5 +57,15 @@ CoverMessages(viewModel.covers, snackbarHostState) // progress of a video, and U
 - **Name:** set `covers_app_name` in the app's `strings.xml`. Any other text in
   [strings.xml](src/main/res/values/strings.xml) can be replaced the same way.
 - **Files:** implement `CoverFiles` to keep them somewhere else.
+
+## Change it
+
+Raise `version` in `build.gradle.kts` with every change. When it reaches main and the tests pass, GitHub puts that version
+on the `maven` branch and tags it, such as `covers-v0.1.0`. Published versions are never replaced, so each app moves when
+it asks for the new number.
+
+```
+./gradlew :covers:testDebugUnitTest
+```
 
 Made with ❤️ by [thangkieu](https://me.purrspective.uk) in Singapore

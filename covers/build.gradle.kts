@@ -1,23 +1,32 @@
 // The shared covers library for the Purr Android apps. See README.md for how an app includes it.
 //
-// Versions are written out here rather than in a shared version catalog, so any app can include this
-// folder as a module of its own. An app that uses newer versions gets those.
+// An app that uses newer versions of the dependencies gets those.
 plugins {
   id("com.android.library")
   id("org.jetbrains.kotlin.plugin.compose")
+  `maven-publish`
 }
+
+// Apps ask for this number. Raise it with every change here, or the change never reaches them.
+version = "0.1.0"
+group = "uk.purrspective"
 
 android {
   namespace = "uk.purrspective.covers"
   compileSdk { version = release(37) { minorApiLevel = 0 } }
   resourcePrefix = "covers_"
 
-  defaultConfig { minSdk = 24 }
+  defaultConfig {
+    minSdk = 24
+    // What core-ktx needs. Without this, every app would have to move to 37 as well.
+    aarMetadata { minCompileSdk = 36 }
+  }
   compileOptions {
     sourceCompatibility = JavaVersion.VERSION_11
     targetCompatibility = JavaVersion.VERSION_11
   }
   buildFeatures { compose = true }
+  publishing { singleVariant("release") { withSourcesJar() } }
   testOptions {
     unitTests {
       isIncludeAndroidResources = true
@@ -48,4 +57,18 @@ dependencies {
   testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.10.2")
   testImplementation("org.robolectric:robolectric:4.16.1")
   debugImplementation("androidx.compose.ui:ui-test-manifest")
+}
+
+publishing {
+  publications {
+    register<MavenPublication>("release") {
+      artifactId = "covers"
+      afterEvaluate { from(components["release"]) }
+    }
+  }
+  // A plain folder. The Test workflow puts it on the "maven" branch, where the apps read it.
+  repositories.maven {
+    name = "folder"
+    url = uri(providers.gradleProperty("purr.folder").getOrElse(layout.buildDirectory.dir("maven").get().asFile.path))
+  }
 }

@@ -7,46 +7,36 @@ Shared Android libraries for the Purr apps. Each folder is one library, and an a
 | [covers](covers/README.md) | Homepage cover photos and videos, and the "Your covers" screen |
 | [drive](drive/README.md) | Backup, restore and sync through the person's own Google Drive, on Android and the Mac |
 
-## Include a library in an app
+## Use a library in an app
 
-`drive` comes ready built instead, because Purrdo still uses Android Gradle plugin 8: follow
-[its own steps](drive/README.md#add-it-to-an-app). The steps below are for `covers`.
+Every library comes ready built, so an app needs no GitHub account, no key and no copy of this repository. In
+`settings.gradle.kts`, inside `dependencyResolutionManagement { repositories { … } }`:
 
-The app needs Android Gradle plugin 9 or newer, `compileSdk` 37 and Compose.
+```kotlin
+maven {
+    url = uri("https://raw.githubusercontent.com/thangkieu/purr-components/maven")
+    content { includeGroup("uk.purrspective") }
+}
+```
 
-1. Add this repository as a submodule. It stays at the version you added until you update it.
+Then ask for the libraries the app uses in `app/build.gradle.kts`:
 
-   ```sh
-   git submodule add https://github.com/thangkieu/purr-components.git libs/purr-components
-   ```
+```kotlin
+implementation("uk.purrspective:covers:0.1.0")
+implementation("uk.purrspective:drive:0.1.0")
+```
 
-2. In `settings.gradle.kts`:
-
-   ```kotlin
-   include(":covers")
-   project(":covers").projectDir = file("libs/purr-components/covers")
-   ```
-
-3. In the top `build.gradle.kts`, next to the Android application plugin and with the same version:
-
-   ```kotlin
-   id("com.android.library") version "<your Android Gradle plugin version>" apply false
-   ```
-
-4. In the app's `build.gradle.kts`: `implementation(project(":covers"))`
-
-5. In GitHub Actions, give `actions/checkout` the option `submodules: true`.
-
-After cloning an app that uses this: `git submodule update --init`.
-
-To update later: `git submodule update --remote libs/purr-components`, then commit.
+What each one needs is in its own README: [covers](covers/README.md#add-it-to-an-app), [drive](drive/README.md#add-it-to-an-app).
 
 ## Change a library
 
-Change it here first, then update the submodule in each app. `./gradlew testDebugUnitTest` runs the tests.
-`drive` builds by itself, with [its own steps](drive/README.md#change-it).
+Change it here and raise `version` in the library's `build.gradle.kts`. When it reaches main and the tests pass, GitHub
+puts that version on the `maven` branch and tags it, such as `covers-v0.1.0`. Published versions are never replaced, so
+each app moves when it asks for the new number.
 
-To add a library, make a folder with its own `build.gradle.kts` and `README.md`, include it in `settings.gradle.kts`,
-and add it to the table above. Write its dependency versions in its own build file, so any app can include the folder.
+`./gradlew testDebugUnitTest` runs the tests. `drive` builds by itself, with [its own steps](drive/README.md#change-it).
+
+To add a library, make a folder with its own `build.gradle.kts` (copy the publishing part from `covers`) and `README.md`,
+include it in `settings.gradle.kts`, add it to the publish step in `.github/workflows/test.yml` and to the table above.
 
 Made with ❤️ by [thangkieu](https://me.purrspective.uk) in Singapore
