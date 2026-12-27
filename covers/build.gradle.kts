@@ -8,7 +8,7 @@ plugins {
 }
 
 // Apps ask for this number. Raise it with every change here, or the change never reaches them.
-version = "0.1.1"
+version = "0.1.2"
 group = "uk.purrspective"
 
 android {

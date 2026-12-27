@@ -64,9 +64,9 @@ class CoverRulesTest {
     fun `cover height follows the screen between its limits`() {
         fun height(screen: Int, card: Boolean) = homeCoverHeight(screen, card).value
         assertEquals(232f, height(800, false), 0.01f)
-        assertEquals(352f, height(800, true), 0.01f)
-        assertEquals(220f, height(360, true), 0.01f)
-        assertEquals(396f, height(1200, true), 0.01f)
+        assertEquals(256f, height(800, true), 0.01f)
+        assertEquals(160f, height(360, true), 0.01f)
+        assertEquals(288f, height(1200, true), 0.01f)
     }
 
     @Test
