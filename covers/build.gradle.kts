@@ -8,7 +8,7 @@ plugins {
 }
 
 // Apps ask for this number. Raise it with every change here, or the change never reaches them.
-version = "0.1.0"
+version = "0.1.1"
 group = "uk.purrspective"
 
 android {
@@ -43,7 +43,8 @@ dependencies {
   // Older versions can miss a change saved while a screen opens, and then show the wrong cover.
   api("androidx.datastore:datastore-preferences:1.3.0")
   implementation("androidx.activity:activity-compose:1.10.1")
-  implementation("androidx.compose.material:material-icons-extended")
+  // Only the core set: the extended one adds several MB to apps. Copy a missing icon to CoverIcons.kt.
+  implementation("androidx.compose.material:material-icons-core")
   implementation("androidx.core:core-ktx:1.18.0")
   implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
   implementation("androidx.media3:media3-effect:1.8.0")

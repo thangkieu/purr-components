@@ -17,7 +17,7 @@ maven {
 In `app/build.gradle.kts`:
 
 ```kotlin
-implementation("uk.purrspective:covers:0.1.0")
+implementation("uk.purrspective:covers:0.1.1")
 ```
 
 It needs Compose, Kotlin 2.3, Android Gradle plugin 8.9.1, `compileSdk` 36 and Android 7 (`minSdk 24`), or newer. No
