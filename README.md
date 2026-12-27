@@ -22,7 +22,7 @@ maven {
 Then ask for the libraries the app uses in `app/build.gradle.kts`:
 
 ```kotlin
-implementation("uk.purrspective:covers:0.1.1")
+implementation("uk.purrspective:covers:0.1.2")
 implementation("uk.purrspective:drive:0.1.0")
 ```
 

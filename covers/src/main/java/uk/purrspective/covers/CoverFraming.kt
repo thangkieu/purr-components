@@ -6,10 +6,10 @@ import kotlin.math.abs
 
 /**
  * How tall the homepage cover is, by the same rule as in the owner's other apps: 29% of the screen,
- * or 44% with a card on it. Very small and very large screens count as 500 and 900 dp.
+ * or 32% with a card on it. Very small and very large screens count as 500 and 900 dp.
  */
 fun homeCoverHeight(screenHeightDp: Int, hasCard: Boolean): Dp =
-    (screenHeightDp.coerceIn(500, 900) * (if (hasCard) 0.44f else 0.29f)).dp
+    (screenHeightDp.coerceIn(500, 900) * (if (hasCard) 0.32f else 0.29f)).dp
 
 internal data class CoverCrop(val scaleX: Float, val scaleY: Float, val left: Float, val top: Float)
 
